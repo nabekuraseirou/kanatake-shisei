@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "date": "20270101",
+      "date_label": "令和9年1月1日",
+      "label": "令和9年1月1日号一覧",
+      "filename": "html_reiwa9_dayori_0101",
+      "source_url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa9_dayori/0101/1405.html",
+      "matches": [
+        {
+          "keyword": "かなたけの里公園",
+          "heading": "",
+          "context": "【発行号】令和9年1月1日号\n【掲載面】西区版\n【カテゴリー】お知らせ\nかなたけの里公園　冬の里山観察会～カエルの卵編～\n水辺に入ってニホンアカガエルの卵を観察した後、里山を散策。中学生以下は保護者同伴。\n日時\n2月20日(土曜日)午前10時から正午\n場所・問い合わせ\n同公園(西区金武)\n電話 092-811-5118\nFAX 092-400-0147\n定員\n30人(抽選)\n料金\n無料\n申し込み\n往復はがき(〒819-0035西区金武1367)に代表者の応募事項と参加者全員の氏名・年齢を書いて1月1日から14日(消印有効)に問い合わせ先へ。"
+        }
+      ],
+      "source_type": "html"
+    },
+    {
       "date": "20261215",
       "date_label": "令和8年12月15日",
       "label": "令和8年12月15日号一覧",
@@ -873,7 +888,7 @@
     "20261201.txt",
     "20261215.txt"
   ],
-  "last_updated": "2026-12-24T06:56:49.969599",
+  "last_updated": "2026-12-25T07:18:28.955764",
   "checked_html_issues": [
     "2024/0401",
     "2024/0415",
@@ -938,6 +953,7 @@
     "reiwa8_dayori/1101",
     "reiwa8_dayori/1115",
     "reiwa8_dayori/1201",
-    "reiwa8_dayori/1215"
+    "reiwa8_dayori/1215",
+    "reiwa9_dayori/0101"
   ]
 }
